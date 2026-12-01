@@ -39,7 +39,7 @@ This is a living analysis. A pipeline checks both permit sources and the state's
 <!-- LIVE:START -->
 ## Live status
 
-*Rewritten automatically whenever either permit source publishes. Census data through September 2026; state data through January 2026. Every update is logged in `data/runs.jsonl`.*
+*Rewritten automatically whenever either permit source publishes. Census data through October 2026; state data through January 2026. Every update is logged in `data/runs.jsonl`.*
 
 **Interactive map:** https://sboyapati13.github.io/nj-housing-pace/ (search any town to see both sources side by side).
 
@@ -60,7 +60,7 @@ These are all homes permitted, not affordable homes: neither source tags afforda
 | **Ratio, obligated towns** | **80%** | **82%** |
 | Ratio, towns with no obligation (towns compared) | 116% (21) | 102% (15) |
 
-A source is comparable for a town when the town reported at least 75% of the window's months to it, has a 2021–25 baseline from it (4 of 5 fully reported years), and that baseline predicts at least 10 homes over the window. Each source over its own full period, all homes permitted in obligated towns: state data 6,720 homes through January 2026 (313 towns with usable reports); Census 22,324 homes through September 2026 (all 514 towns with a Census record; 37% Census estimates).
+A source is comparable for a town when the town reported at least 75% of the window's months to it, has a 2021–25 baseline from it (4 of 5 fully reported years), and that baseline predicts at least 10 homes over the window. Each source over its own full period, all homes permitted in obligated towns: state data 6,720 homes through January 2026 (313 towns with usable reports); Census 23,274 homes through October 2026 (all 514 towns with a Census record; 37% Census estimates).
 
 **Map classes** (Figure 1).
 
@@ -90,9 +90,9 @@ Of the 172 colored obligated towns, 61 rest on both sources and 111 on one compa
 - Homes permitted in 2024–25 minus homes reported completed in 2024–25: **19,172** across 341 towns, a rough size of the recent pipeline.
 - 90 towns are marked missing in the state's completions file for the latest full year and are left out.
 
-*Sensitivity, not a measure of progress:* if 20% of the homes permitted in obligated towns were affordable, they would equal 38% (state) and 44% (Census) of the obligation pro-rated to date, each source over its own period (39% and 44% with final numbers where settled). This feeds no class, count or chart.
+*Sensitivity, not a measure of progress:* if 20% of the homes permitted in obligated towns were affordable, they would equal 38% (state) and 43% (Census) of the obligation pro-rated to date, each source over its own period (39% and 43% with final numbers where settled). This feeds no class, count or chart.
 
-First run under the current method: no earlier release to compare against yet.
+No town changed class since the previous release.
 
 ![Figure 2](out/county_live_progress.png)
 
@@ -102,17 +102,17 @@ First run under the current method: no earlier release to compare against yet.
 
 | Check | Status | Detail |
 |---|---|---|
-| round window | OK | Fourth Round active: month 15 of 120 (Census), 7 (state data). |
+| round window | OK | Fourth Round active: month 16 of 120 (Census), 7 (state data). |
 | census freshness | OK | Latest Census data is 2 months old (normal lag is 1–3). |
-| state permits freshness | OK | Latest state permit data (NJ DCA) is 10 months old (normal lag is 8–10). |
+| state permits freshness | OK | Latest state permit data (NJ DCA) is 11 months old (normal lag is 8–10). |
 | census format | OK | 41 columns (expected 41), 562 NJ places (expected 550+). |
 | town match | OK | 564 of 564 towns matched to at least one permit source. |
-| reporting coverage | OK | Towns holding 74% of the obligation have usable state permit data since July 2025, and 54% reported at least 75% of months to Census. Warns only when neither source covers 60%. |
+| reporting coverage | OK | Towns holding 74% of the obligation have usable state permit data since July 2025, and 56% reported at least 75% of months to Census. Warns only when neither source covers 60%. |
 | comparison coverage | WARN | Obligated towns holding 55% of the obligation can be compared with their 2021–25 rate on at least one source (47% state, 36% Census, 28% both). Warns under 60%. |
 | source agreement | OK | Of 71 obligated towns comparable on both sources, 37 fall in the same band, 24 are one band apart and 10 are two or more bands apart. |
 | negative values | OK | 0 towns had negative homes permitted since July 2025 (clipped to 0). |
 | obligation source | OK | DCA obligation workbook unchanged upstream. |
-| completions freshness | OK | Latest completions data (NJ DCA certificates of occupancy) is 10 months old (normal lag is 8–10). Completions are a secondary layer. |
+| completions freshness | OK | Latest completions data (NJ DCA certificates of occupancy) is 11 months old (normal lag is 8–10). Completions are a secondary layer. |
 | proxy validity | MANUAL | Figures are all homes permitted; neither source tags affordable units. Reviewed by hand each month (data/review_log.md). |
 
 *Run history under the current method (last 12 updates; full log, including superseded methods, in `data/runs.jsonl`):*
@@ -120,6 +120,7 @@ First run under the current method: no earlier release to compare against yet.
 | Census data through | State data through | Run date | Ratio, obligated (state) | Ratio, obligated (Census) | Coverage | Large-producer gaps |
 |---|---|---|---|---|---|---|
 | 2026-09 | 2026-01 | 2026-11-23 | 80% | 82% | 55% | 48 |
+| 2026-10 | 2026-01 | 2026-12-01 | 80% | 82% | 55% | 48 |
 <!-- LIVE:END -->
 
 ## 1. Background

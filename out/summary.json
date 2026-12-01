@@ -1,8 +1,8 @@
 {
   "method": "v4",
-  "vintage": "2026-09",
+  "vintage": "2026-10",
   "dca_vintage": "2026-01",
-  "months_elapsed": 15,
+  "months_elapsed": 16,
   "dca_months_elapsed": 7,
   "towns": 564,
   "towns_matched": 564,
@@ -435,17 +435,17 @@
   "dca_units_usable": 6720,
   "dca_towns_usable": 313,
   "dca_obligation_share_usable": 0.7449,
-  "census_units_all": 22324,
+  "census_units_all": 23274,
   "census_obligated_towns": 514,
-  "census_estimate_share": 0.3694,
-  "census_units_usable": 11535,
-  "census_towns_usable": 201,
-  "census_obligation_share_usable": 0.5391,
-  "exempt_share_census": 0.3736,
+  "census_estimate_share": 0.3713,
+  "census_units_usable": 12460,
+  "census_towns_usable": 214,
+  "census_obligation_share_usable": 0.5553,
+  "exempt_share_census": 0.3727,
   "exempt_share_dca": 0.3611,
   "sens_affordable_dca": 0.3828,
-  "sens_affordable_census": 0.4424,
-  "sens_affordable_census_usable": 0.4238,
+  "sens_affordable_census": 0.4324,
+  "sens_affordable_census_usable": 0.4166,
   "base_census_avg_units": 15393.1,
   "base_census_towns": 314,
   "base_dca_avg_units": 22832.1,
@@ -456,7 +456,7 @@
   "final_numbers_found": 14,
   "final_numbers_firm": 10,
   "sens_affordable_final_dca": 0.3851,
-  "sens_affordable_final_census": 0.4448,
+  "sens_affordable_final_census": 0.4348,
   "co_vintage": "2026-01",
   "co_months_since_round_start": 7,
   "co_reported_since_jul2025": 9735,
@@ -473,7 +473,7 @@
       {
         "check": "round_window",
         "status": "ok",
-        "detail": "Fourth Round active: month 15 of 120 (Census), 7 (state data)."
+        "detail": "Fourth Round active: month 16 of 120 (Census), 7 (state data)."
       },
       {
         "check": "census_freshness",
@@ -483,7 +483,7 @@
       {
         "check": "state_permits_freshness",
         "status": "ok",
-        "detail": "Latest state permit data (NJ DCA) is 10 months old (normal lag is 8\u201310)."
+        "detail": "Latest state permit data (NJ DCA) is 11 months old (normal lag is 8\u201310)."
       },
       {
         "check": "census_format",
@@ -498,7 +498,7 @@
       {
         "check": "reporting_coverage",
         "status": "ok",
-        "detail": "Towns holding 74% of the obligation have usable state permit data since July 2025, and 54% reported at least 75% of months to Census. Warns only when neither source covers 60%."
+        "detail": "Towns holding 74% of the obligation have usable state permit data since July 2025, and 56% reported at least 75% of months to Census. Warns only when neither source covers 60%."
       },
       {
         "check": "comparison_coverage",
@@ -523,7 +523,7 @@
       {
         "check": "completions_freshness",
         "status": "ok",
-        "detail": "Latest completions data (NJ DCA certificates of occupancy) is 10 months old (normal lag is 8\u201310). Completions are a secondary layer."
+        "detail": "Latest completions data (NJ DCA certificates of occupancy) is 11 months old (normal lag is 8\u201310). Completions are a secondary layer."
       },
       {
         "check": "proxy_validity",

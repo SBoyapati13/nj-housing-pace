@@ -132,10 +132,17 @@
       "sha256": "a4e6d0ffef5139bf9d756455d76abb4e89dd94fb832583e94bfea2afdf6432d5",
       "size": "841554",
       "url": "https://www2.census.gov/econ/bps/Place/Northeast%20Region/ne2610y.txt"
+    },
+    "ne2611y.txt": {
+      "fetched_utc": "2026-12-28T23:31:36+00:00",
+      "last_modified": "Wed, 23 Dec 2026 12:30:28 GMT",
+      "sha256": "9264301fce3cdaed455340ff20a2baa3cfd1f7cdaf14196a12c90be47c685cad",
+      "size": null,
+      "url": "https://www2.census.gov/econ/bps/Place/Northeast%20Region/ne2611y.txt"
     }
   },
   "vintage": {
-    "month": 10,
+    "month": 11,
     "year": 2026
   }
 }
